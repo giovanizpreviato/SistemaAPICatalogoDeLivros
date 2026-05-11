@@ -77,5 +77,52 @@ namespace BibliotecaAPI.Repositories
 
             return livro;
         }
+
+        public bool Atualizar(int id, Livro livroAtualizado)
+        {
+            // Carregar a lista atual de livros
+            List<Livro> livros = Listar();
+
+            // Busca o livro que possui o id informado
+            Livro? livro = livros.FirstOrDefault(l => l.Id == id);
+
+            // Se não encontrar o livro, retorna falso
+            if(livro == null)
+            {
+                return false;
+            }
+
+            // Atualiza os dados do livro encontrado
+            livro.Titulo = livroAtualizado.Titulo;
+            livro.Autor = livroAtualizado.Autor;
+            livro.AnoPublicacao = livroAtualizado.AnoPublicacao;
+            livro.Disponivel = livroAtualizado.Disponivel;
+
+            // Salvar as alterações
+            Salvar(livros);
+
+            // Retorna true indicando que atualizou com sucesso
+            return true;
+
+        }
+
+        public bool Remover(int id)
+        {
+            List<Livro> livros = Listar();
+
+            Livro livro = livros.FirstOrDefault(l => l.Id == id);
+
+            if(livro == null)
+            {
+                return false;
+            }
+
+            // Se encontrar o livro, remova ele da lista
+            livros.Remove(livro);
+
+            Salvar(livros);
+
+            return true;
+        }
     }
 }

@@ -1,0 +1,16 @@
+[
+  {
+    "Id": 1,
+    "Titulo": "Revolução dos bichos",
+    "Autor": "Welton",
+    "AnoPublicacao": 2010,
+    "Disponivel": true
+  },
+  {
+    "Id": 2,
+    "Titulo": "Revolução dos bichos",
+    "Autor": "Welton",
+    "AnoPublicacao": 2010,
+    "Disponivel": true
+  }
+]

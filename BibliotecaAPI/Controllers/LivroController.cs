@@ -33,7 +33,7 @@ namespace BibliotecaAPI.Controllers
 
             if(livro == null)
             {
-                return NotFound("Livro não encontrado");
+                return NotFound("Livro não encontrado.");
                 // return StatusCode(404, "Livro não encontrado.");
             }
 
@@ -54,6 +54,40 @@ namespace BibliotecaAPI.Controllers
             {
                 return BadRequest(erro.Message);
             }
+        }
+
+        [HttpPut("{id}")]
+        public ActionResult Atualizar(int id, Livro livro)
+        {
+            bool atualizado = _service.Atualizar(id, livro);
+
+            try
+            {
+                if(!atualizado)
+                {
+                    return NotFound("Livro não encontado.");
+                }
+
+                return Ok("Livro atualizado com sucesso.");
+            }
+
+            catch (Exception erro)
+            {
+                return BadRequest(erro.Message);
+            }
+        }
+
+        [HttpDelete("{id}")]
+        public ActionResult Remove(int id)
+        {
+            bool removido = _service.Remover(id);
+
+            if(!removido)
+            {
+                return NotFound("Livro não encontrado.");
+            }
+
+            return NoContent();
         }
     }
 }

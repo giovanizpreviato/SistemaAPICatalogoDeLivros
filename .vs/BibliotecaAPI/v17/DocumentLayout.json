@@ -1,7 +1,28 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\fic\\Desktop\\API_C#\\BibliotecaAPI\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{017BCE7A-08DB-42DB-A0D6-ED3F16DDC3DE}|BibliotecaAPI\\BibliotecaAPI.csproj|c:\\users\\fic\\desktop\\api_c#\\bibliotecaapi\\bibliotecaapi\\controllers\\livrocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{017BCE7A-08DB-42DB-A0D6-ED3F16DDC3DE}|BibliotecaAPI\\BibliotecaAPI.csproj|solutionrelative:bibliotecaapi\\controllers\\livrocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{017BCE7A-08DB-42DB-A0D6-ED3F16DDC3DE}|BibliotecaAPI\\BibliotecaAPI.csproj|c:\\users\\fic\\desktop\\api_c#\\bibliotecaapi\\bibliotecaapi\\services\\livroservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{017BCE7A-08DB-42DB-A0D6-ED3F16DDC3DE}|BibliotecaAPI\\BibliotecaAPI.csproj|solutionrelative:bibliotecaapi\\services\\livroservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{017BCE7A-08DB-42DB-A0D6-ED3F16DDC3DE}|BibliotecaAPI\\BibliotecaAPI.csproj|c:\\users\\fic\\desktop\\api_c#\\bibliotecaapi\\bibliotecaapi\\repositories\\livrorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{017BCE7A-08DB-42DB-A0D6-ED3F16DDC3DE}|BibliotecaAPI\\BibliotecaAPI.csproj|solutionrelative:bibliotecaapi\\repositories\\livrorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{017BCE7A-08DB-42DB-A0D6-ED3F16DDC3DE}|BibliotecaAPI\\BibliotecaAPI.csproj|c:\\users\\fic\\desktop\\api_c#\\bibliotecaapi\\bibliotecaapi\\interfaces\\ilivrorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{017BCE7A-08DB-42DB-A0D6-ED3F16DDC3DE}|BibliotecaAPI\\BibliotecaAPI.csproj|solutionrelative:bibliotecaapi\\interfaces\\ilivrorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{017BCE7A-08DB-42DB-A0D6-ED3F16DDC3DE}|BibliotecaAPI\\BibliotecaAPI.csproj|c:\\users\\fic\\desktop\\api_c#\\bibliotecaapi\\bibliotecaapi\\dados\\livros.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{017BCE7A-08DB-42DB-A0D6-ED3F16DDC3DE}|BibliotecaAPI\\BibliotecaAPI.csproj|solutionrelative:bibliotecaapi\\dados\\livros.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -9,11 +30,76 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "livros.json",
+              "DocumentMoniker": "C:\\Users\\fic\\Desktop\\API_C#\\BibliotecaAPI\\BibliotecaAPI\\Dados\\livros.json",
+              "RelativeDocumentMoniker": "BibliotecaAPI\\Dados\\livros.json",
+              "ToolTip": "C:\\Users\\fic\\Desktop\\API_C#\\BibliotecaAPI\\BibliotecaAPI\\Dados\\livros.json",
+              "RelativeToolTip": "BibliotecaAPI\\Dados\\livros.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-11T17:20:23.27Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LivroController.cs",
+              "DocumentMoniker": "C:\\Users\\fic\\Desktop\\API_C#\\BibliotecaAPI\\BibliotecaAPI\\Controllers\\LivroController.cs",
+              "RelativeDocumentMoniker": "BibliotecaAPI\\Controllers\\LivroController.cs",
+              "ToolTip": "C:\\Users\\fic\\Desktop\\API_C#\\BibliotecaAPI\\BibliotecaAPI\\Controllers\\LivroController.cs",
+              "RelativeToolTip": "BibliotecaAPI\\Controllers\\LivroController.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAswFkAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T17:09:50.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LivroService.cs",
+              "DocumentMoniker": "C:\\Users\\fic\\Desktop\\API_C#\\BibliotecaAPI\\BibliotecaAPI\\Services\\LivroService.cs",
+              "RelativeDocumentMoniker": "BibliotecaAPI\\Services\\LivroService.cs",
+              "ToolTip": "C:\\Users\\fic\\Desktop\\API_C#\\BibliotecaAPI\\BibliotecaAPI\\Services\\LivroService.cs",
+              "RelativeToolTip": "BibliotecaAPI\\Services\\LivroService.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAA2wEQAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T17:04:55.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LivroRepository.cs",
+              "DocumentMoniker": "C:\\Users\\fic\\Desktop\\API_C#\\BibliotecaAPI\\BibliotecaAPI\\Repositories\\LivroRepository.cs",
+              "RelativeDocumentMoniker": "BibliotecaAPI\\Repositories\\LivroRepository.cs",
+              "ToolTip": "C:\\Users\\fic\\Desktop\\API_C#\\BibliotecaAPI\\BibliotecaAPI\\Repositories\\LivroRepository.cs",
+              "RelativeToolTip": "BibliotecaAPI\\Repositories\\LivroRepository.cs",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAiwHwAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T16:54:20.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ILivroRepository.cs",
+              "DocumentMoniker": "C:\\Users\\fic\\Desktop\\API_C#\\BibliotecaAPI\\BibliotecaAPI\\Interfaces\\ILivroRepository.cs",
+              "RelativeDocumentMoniker": "BibliotecaAPI\\Interfaces\\ILivroRepository.cs",
+              "ToolTip": "C:\\Users\\fic\\Desktop\\API_C#\\BibliotecaAPI\\BibliotecaAPI\\Interfaces\\ILivroRepository.cs",
+              "RelativeToolTip": "BibliotecaAPI\\Interfaces\\ILivroRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T16:52:40.417Z",
+              "EditorCaption": ""
             }
           ]
         }
